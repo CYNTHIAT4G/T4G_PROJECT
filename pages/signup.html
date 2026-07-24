@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniConnect | Sign Up</title>
+  <link rel="stylesheet" href="../src/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo-container">
+      <div class="logo-badge">U</div>
+      <span class="logo-text">UniConnect</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="events.html" class="nav-link">Events</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="login.html" class="btn-nav-cta">Log In</a></li>
+       <li><a href="signup.html" class="btn-nav-cta">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <div class="auth-hero-wrapper">
+    <div class="auth-hero-bg"></div>
+
+    <div class="auth-card auth-card-wide">
+      <div class="auth-badge-icon"></div>
+      <h2>Welcome to UniConnect</h2>
+      
+      <form id="signupForm">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="First Name" required>
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Last Name" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <input type="email" class="form-control" placeholder="University Email" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <input type="password" class="form-control" placeholder="Password" required>
+          </div>
+          <div class="form-group">
+            <input type="password" class="form-control" placeholder="Confirm Password" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <select class="form-control">
+              <option>Select Program</option>
+              <option>Computer Science</option>
+              <option>Business Administration</option>
+              <option>Public Administration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Upload Photo URL">
+          </div>
+        </div>
+
+        <button type="submit" class="btn-gold w-full mt-1">Create Account</button>
+      </form>
+
+      <p class="auth-footer-text">Already have an account? <a href="login.html">Log In</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <h4>Executive Section</h4>
+        <p>200 Campus Avenue, Suite 500<br>Tel: (555) 129-5030</p>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-icon">t</a>
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">yt</a>
+        <a href="#" class="social-icon">ig</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../src/javascript.js"></script>
+</body>
+</html>
