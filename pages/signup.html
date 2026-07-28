@@ -3,93 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UniConnect | Sign Up</title>
-  <link rel="stylesheet" href="../src/style.css">
+  <title>Signup - UniConnect</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav class="navbar">
-    <div class="logo-container">
-      <div class="logo-badge">U</div>
-      <span class="logo-text">UniConnect</span>
-    </div>
-    <ul class="nav-menu">
-      <li><a href="../index.html" class="nav-link">Home</a></li>
-      <li><a href="about.html" class="nav-link">About Us</a></li>
-      <li><a href="events.html" class="nav-link">Events</a></li>
-      <li><a href="resources.html" class="nav-link">Resources</a></li>
-      <li><a href="contact.html" class="nav-link">Contact</a></li>
-      <li><a href="login.html" class="btn-nav-cta">Log In</a></li>
-       <li><a href="signup.html" class="btn-nav-cta">Sign Up</a></li>
+  <!-- Navigation -->
+  <nav>
+    <h1>UniConnect</h1>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="login.html">LOGIN</a></li>
+      <li><a href="signup.html" class="active">SIGNUP</a></li>
+      <li><a href="#events">EVENTS</a></li>
+      <li><a href="#resources">RESOURCES</a></li>
+      <li><a href="#contact">CONTACT</a></li>
     </ul>
   </nav>
 
-  <div class="auth-hero-wrapper">
-    <div class="auth-hero-bg"></div>
+  <!-- Banner -->
+  <section class="banner">
+    <h2>Signup</h2>
+  </section>
 
-    <div class="auth-card auth-card-wide">
-      <div class="auth-badge-icon"></div>
-      <h2>Welcome to UniConnect</h2>
-      
-      <form id="signupForm">
-        <div class="form-row">
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="First Name" required>
-          </div>
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="Last Name" required>
-          </div>
-        </div>
+  <!-- Signup Forms -->
+  <section class="signup-section">
+    <!-- Student Information -->
+    <div class="signup-box">
+      <h3>Student Information</h3>
+      <form id="student-form">
+        <label for="student-name">Full Name</label>
+        <input type="text" id="student-name" placeholder="Enter your full name">
 
-        <div class="form-group">
-          <input type="email" class="form-control" placeholder="University Email" required>
-        </div>
+        <label for="student-password">Password</label>
+        <input type="password" id="student-password" placeholder="Enter password">
 
-        <div class="form-row">
-          <div class="form-group">
-            <input type="password" class="form-control" placeholder="Password" required>
-          </div>
-          <div class="form-group">
-            <input type="password" class="form-control" placeholder="Confirm Password" required>
-          </div>
-        </div>
+        <label for="student-confirm">Confirm Password</label>
+        <input type="password" id="student-confirm" placeholder="Confirm password">
 
-        <div class="form-row">
-          <div class="form-group">
-            <select class="form-control">
-              <option>Select Program</option>
-              <option>Computer Science</option>
-              <option>Business Administration</option>
-              <option>Public Administration</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="Upload Photo URL">
-          </div>
-        </div>
+        <label for="student-year">Graduation Year</label>
+        <input type="text" id="student-year" placeholder="e.g. 2026">
 
-        <button type="submit" class="btn-gold w-full mt-1">Create Account</button>
+        <button type="submit">Register As Student</button>
       </form>
-
-      <p class="auth-footer-text">Already have an account? <a href="login.html">Log In</a></p>
     </div>
-  </div>
 
+    <!-- Alumni Information -->
+    <div class="signup-box">
+      <h3>Alumni / General Information</h3>
+      <form id="alumni-form">
+        <label for="alumni-company">Company / Institution Name</label>
+        <input type="text" id="alumni-company" placeholder="Enter company/institution">
+
+        <label for="alumni-job">Job Title (optional)</label>
+        <input type="text" id="alumni-job" placeholder="Enter job title">
+
+        <label for="alumni-interest">Primary Areas of Interest (optional)</label>
+        <input type="text" id="alumni-interest" placeholder="Enter interests">
+
+        <button type="submit">Register As Alumni</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Checkboxes -->
+  <section class="checkboxes">
+    <label><input type="checkbox"> I agree to the Privacy Policy</label>
+    <label><input type="checkbox"> Allow my profile to be searchable by other users</label>
+    <label><input type="checkbox"> Receive Event Invitations</label>
+    <label><input type="checkbox"> Receive Alumni Association News</label>
+    <label><input type="checkbox"> Receive relevant Resources</label>
+  </section>
+
+  <!-- Footer -->
   <footer>
-    <div class="footer-content">
-      <div class="footer-info">
-        <h4>Executive Section</h4>
-        <p>200 Campus Avenue, Suite 500<br>Tel: (555) 129-5030</p>
-      </div>
-      <div class="social-links">
-        <a href="#" class="social-icon">t</a>
-        <a href="#" class="social-icon">f</a>
-        <a href="#" class="social-icon">yt</a>
-        <a href="#" class="social-icon">ig</a>
-      </div>
-    </div>
+    <p>&copy; 2026 UniConnect | All Rights Reserved</p>
   </footer>
 
-  <script src="../src/javascript.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
