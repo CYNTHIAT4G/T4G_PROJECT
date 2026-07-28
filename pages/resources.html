@@ -3,66 +3,129 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resources - UniConnect</title>
-  <link rel="stylesheet" href="style.css">
+  <title>UniConnect | Resources</title>
+  <link rel="stylesheet" href="../src/style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <h1>UniConnect</h1>
-    <ul>
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="about.html">ABOUT</a></li>
-      <li><a href="login.html">LOGIN</a></li>
-      <li><a href="signup.html">SIGNUP</a></li>
-      <li><a href="events.html">EVENTS</a></li>
-      <li><a href="resources.html" class="active">RESOURCES</a></li>
-      <li><a href="#contact">CONTACT</a></li>
+  <nav class="navbar">
+    <div class="logo-container">
+      <div class="logo-badge">U</div>
+      <span class="logo-text">UniConnect</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="events.html" class="nav-link">Events</a></li>
+      <li><a href="resources.html" class="nav-link active">Resources</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="signup.html" class="btn-nav-cta">Sign Up</a></li>
     </ul>
   </nav>
 
-  <!-- Banner -->
-  <section class="banner">
-    <h2>UniConnect Student Resources</h2>
-  </section>
+  <header class="hero-banner">
+    <div class="hero-content">
+      <h1>UniConnect Student Resources</h1>
+      <p>Access study tools, academic guidance, and essential university services online.</p>
+    </div>
+  </header>
 
-  <!-- Resource Cards -->
-  <section class="resources-grid">
-    <div class="resource-card">
-      <h3>Academic Support</h3>
-      <button>Learn More</button>
-    </div>
-    <div class="resource-card">
-      <h3>IT Services</h3>
-      <button>Learn More</button>
-    </div>
-    <div class="resource-card">
-      <h3>Wellness</h3>
-      <button>Learn More</button>
-    </div>
-    <div class="resource-card">
-      <h3>Financial Aid</h3>
-      <button>Learn More</button>
-    </div>
-  </section>
+  <main class="main-container">
+    <section>
+      <div class="section-header">
+        <h2>Key Resources</h2>
+      </div>
 
-  <!-- Downloads -->
-  <section class="downloads">
-    <h3>Downloads</h3>
-    <ul>
-      <li><a href="terms.pdf">Terms & Conditions</a></li>
-      <li><a href="project-overview.pdf">Project Overview.pdf</a></li>
-      <li><a href="user-manual.pdf">User Manual</a></li>
-      <li><a href="privacy.pdf">Privacy Policy</a></li>
-    </ul>
-  </section>
+      <div class="grid-4">
+        <div class="card text-center">
+          <div class="resource-icon-badge">📖</div>
+          <div class="card-body">
+            <h3 class="card-title">Academic Support</h3>
+            <p class="card-text">Tutoring services, writing centers, and academic advisement links.</p>
+            <button class="btn-gold">Learn More</button>
+          </div>
+        </div>
 
-  <!-- Footer -->
+        <div class="card text-center">
+          <div class="resource-icon-badge">💻</div>
+          <div class="card-body">
+            <h3 class="card-title">IT Services</h3>
+            <p class="card-text">Software downloads, Wi-Fi configuration guides, and helpdesk support.</p>
+            <button class="btn-gold">Learn More</button>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="resource-icon-badge">💙</div>
+          <div class="card-body">
+            <h3 class="card-title">Wellness</h3>
+            <p class="card-text">Health center contacts, counseling appointments, and wellness workshops.</p>
+            <button class="btn-gold">Learn More</button>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="resource-icon-badge">💲</div>
+          <div class="card-body">
+            <h3 class="card-title">Financial Aid</h3>
+            <p class="card-text">Scholarship applications, tuition assistance, and grant details.</p>
+            <button class="btn-gold">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-4">
+      <div class="grid-2">
+        <div class="resource-library-box">
+          <h3 class="contact-header-title mb-1">Resource Library</h3>
+          <div class="resource-filter-row">
+            <select class="form-control"><option>Category</option></select>
+            <select class="form-control"><option>Date</option></select>
+          </div>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span>📄 Course Registration Guide.pdf</span>
+              <span>📥</span>
+            </div>
+            <div class="resource-item">
+              <span>📄 Campus Map & Parking Rules.pdf</span>
+              <span>📥</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" class="resource-side-img" alt="Students working together">
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>&copy; 2026 UniConnect | All Rights Reserved</p>
+    <div class="footer-content">
+      <div class="footer-info">
+      <div class="logo-badge">U</div>
+       <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+      <li><a href="pages/events.html" class="nav-link">Events</a></li>
+      <li><a href="pages/resources.html" class="nav-link">Resources</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      <li><a href="pages/login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="pages/signup.html" class="btn-nav-cta">Sign Up</a></li>
+      </ul>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-icon">t</a>
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">yt</a>
+        <a href="#" class="social-icon">ig</a>
+      </div>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="javascript.js"></script>
 </body>
 </html>

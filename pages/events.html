@@ -3,63 +3,107 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Events - UniConnect</title>
-  <link rel="stylesheet" href="style.css">
+  <title>UniConnect | Events</title>
+  <link rel="stylesheet" href="../src/style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <h1>UniConnect</h1>
-    <ul>
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="about.html">ABOUT</a></li>
-      <li><a href="login.html">LOGIN</a></li>
-      <li><a href="signup.html">SIGNUP</a></li>
-      <li><a href="events.html" class="active">EVENTS</a></li>
-      <li><a href="#resources">RESOURCES</a></li>
-      <li><a href="#contact">CONTACT</a></li>
+  <nav class="navbar">
+    <div class="logo-container">
+      <div class="logo-badge">U</div>
+      <span class="logo-text">UniConnect</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="events.html" class="nav-link">Events</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="signup.html" class="btn-nav-cta">Sign Up</a></li>
     </ul>
   </nav>
 
-  <!-- Banner -->
-  <section class="banner">
-    <h2>UNICONNECT</h2>
-  </section>
+  <header class="hero-banner">
+    <div class="hero-content">
+      <h1>Campus Events</h1>
+      <p>Stay informed about upcoming workshops, galas, and symposiums.</p>
+    </div>
+  </header>
 
-  <!-- Events Grid -->
-  <section class="events-grid">
-    <div class="event-card">
-      <img src="strategy.jpg" alt="Strategy & Planning">
-      <h3>Strategy & Planning</h3>
-    </div>
-    <div class="event-card">
-      <img src="conference.jpg" alt="Annual Conference">
-      <h3>Annual Conference</h3>
-    </div>
-    <div class="event-card">
-      <img src="innovation.jpg" alt="Innovation & Tech">
-      <h3>Innovation & Tech</h3>
-    </div>
-    <div class="event-card">
-      <img src="campus.jpg" alt="Campus Involvement">
-      <h3>Campus Involvement</h3>
-    </div>
-    <div class="event-card">
-      <img src="welcome.jpg" alt="Welcome Week">
-      <h3>Welcome Week</h3>
-    </div>
-    <div class="event-card">
-      <img src="network.jpg" alt="Networking Event">
-      <h3>Networking Event</h3>
-    </div>
-  </section>
+  <main class="main-container">
+    <section>
+      <div class="section-header">
+        <h2>Featured Events</h2>
+      </div>
 
-  <!-- Footer -->
+      <div class="grid-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Gala">
+          <div class="card-body">
+            <h3 class="card-title">Alumni Gala Dinner</h3>
+            <p class="card-subtitle">Dec 5, 2026 - 1:20pm</p>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+            <button class="btn-gold">Sign Up</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Symposium">
+          <div class="card-body">
+            <h3 class="card-title">Research Symposium</h3>
+            <p class="card-subtitle">Dec 2, 2026 - 1:45pm</p>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+            <button class="btn-gold">Sign Up</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Orientation">
+          <div class="card-body">
+            <h3 class="card-title">Student Orientation</h3>
+            <p class="card-subtitle">Dec 5, 2026 - 7:50pm</p>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+            <button class="btn-gold">Sign Up</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 4rem;">
+      <div style="display: flex; gap: 2rem; align-items: center; background: var(--white); padding: 2rem; border-radius: var(--card-radius);">
+        <div style="flex: 1;">
+          <h2 style="color: var(--navy-dark); margin-bottom: 0.5rem;">Upcoming Events</h2>
+          <p style="color: var(--text-muted);">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=600&q=80" style="width: 350px; border-radius: 8px;" alt="Audience">
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>&copy; 2026 UniConnect | All Rights Reserved</p>
+    <div class="footer-content">
+      <div class="footer-info">
+        <div class="logo-badge">U</div>
+       <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+      <li><a href="pages/events.html" class="nav-link">Events</a></li>
+      <li><a href="pages/resources.html" class="nav-link">Resources</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      <li><a href="pages/login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="pages/signup.html" class="btn-nav-cta">Sign Up</a></li>
+      </ul>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-icon">t</a>
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">yt</a>
+        <a href="#" class="social-icon">ig</a>
+      </div>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="../src/javascript.js"></script>
 </body>
 </html>

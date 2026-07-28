@@ -3,71 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UniConnect</title>
-  <link rel="stylesheet" href="style.css">
+  <title>UniConnect | Home</title>
+  <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <h1>UniConnect</h1>
-    <ul>
-      <li><a href="#home" class="active">HOME</a></li>
-      <li><a href="#about">ABOUT</a></li>
-      <li><a href="#events">EVENTS</a></li>
-      <li><a href="#resources">RESOURCES</a></li>
-      <li><a href="#contact">CONTACT</a></li>
-      <li><a href="#login">LOGIN</a></li>
-      <li><a href="#signup">SIGNUP</a></li>
-    </ul>
-  </nav>
-
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <h2>Connecting Students, Campus Life & Careers</h2>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <div class="container">
-      <h2>About UniConnect</h2>
-      <p>UniConnect is a centralized hub designed to bridge the gap between students, campus life, and career opportunities. Explore clubs, collaborate with peers, and prepare for your future career all in one place.</p>
+  <nav class="navbar">
+    <div class="logo-container">
+      <div class="logo-badge">U</div>
+      <span class="logo-text">UniConnect</span>
     </div>
-  </section>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+      <li><a href="pages/events.html" class="nav-link">Events</a></li>
+      <li><a href="pages/resources.html" class="nav-link">Resources</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      <li><a href="pages/login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="pages/signup.html" class="btn-nav-cta">Sign Up</a></li>
+      </ul>
+     </nav>
 
-  <!-- Features Section -->
-  <section id="features" class="features">
-    <div class="feature">
-      <img src="campus-life.jpg" alt="Campus Life & Clubs">
-      <h3>Campus Life & Clubs</h3>
-      <p>Discover exciting clubs, societies, and activities happening across campus.</p>
+  <header class="hero-banner">
+    <div class="hero-content">
+      <h1>University Community Portal</h1>
+      <p>Connecting students, faculty, and academic resources into a single unified platform.</p>
+      <a href="resources.html" class="btn-gold">Explore Resources</a>
     </div>
-    <div class="feature">
-      <img src="peer-collaboration.jpg" alt="Peer Collaboration">
-      <h3>Peer Collaboration</h3>
-      <p>Connect with classmates, share resources, and collaborate on projects.</p>
-    </div>
-    <div class="feature">
-      <img src="career-events.jpg" alt="Networking & Career Events">
-      <h3>Networking & Career Events</h3>
-      <p>Attend workshops, career fairs, and networking events to prepare for your future.</p>
-    </div>
-  </section>
+  </header>
 
-  <!-- Testimonials Section -->
-  <section id="testimonials" class="testimonials">
-    <h2>Student Testimonials</h2>
-    <div class="testimonial">"UniConnect helped me find the right club and meet amazing people!" — Sarah</div>
-    <div class="testimonial">"The collaboration tools made group projects so much easier." — James</div>
-    <div class="testimonial">"I landed my internship through a UniConnect networking event." — Amina</div>
-  </section>
+  <main class="main-container">
+    <section>
+      <div class="section-header">
+        <h2>Featured Events</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80" alt="Event" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Campus Life & Clubs</h3>
+            <p class="card-text">Explore student organizations, stay updated on university news, and never miss out on campus traditions.</p>
+            <a href="events.html" class="btn-gold" style="text-align: center;">Learn More</a>
+          </div>
+        </div>
 
-  <!-- Footer -->
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=80" alt="Event" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Peer Collaboration</h3>
+            <p class="card-text">Find study groups, collaborate on academic projects, and share valuable learning resources with classmates.</p>
+            <a href="events.html" class="btn-gold" style="text-align: center;">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Event" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">Networking & Career Events</h3>
+            <p class="card-text">Connect with industry leaders, attend career fairs, and unlock exclusive internship opportunities.</p>
+            <a href="events.html" class="btn-gold" style="text-align: center;">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 4rem;">
+      <div class="section-header">
+        <h2>Student Testimonials</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <p class="card-text">UniConnect made it so easy to find study groups during my freshman year. I met my best friends and built a network that helped me excel in my major.
+</p>
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <div style="width: 36px; height: 36px; border-radius: 50%; background: #CBD5E1;"></div>
+              <span style="font-size: 0.85rem; font-weight: 600;">Alex Rivera, Class of '25</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <p class="card-text">Finding campus events and career workshops used to be disorganized. Now, everything I need to get involved and land internships is right here.
+</p>
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <div style="width: 36px; height: 36px; border-radius: 50%; background: #CBD5E1;"></div>
+              <span style="font-size: 0.85rem; font-weight: 600;">Maya Patel, Class of '24</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <p class="card-text">As a student club leader, UniConnect helped us double our event attendance by giving us a direct way to reach students across campus.
+</p>
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <div style="width: 36px; height: 36px; border-radius: 50%; background: #CBD5E1;"></div>
+              <span style="font-size: 0.85rem; font-weight: 600;">Jordan Lee, Class of '26</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>&copy; 2026 UniConnect | All Rights Reserved</p>
+    <div class="footer-content">
+      <div class="footer-info">
+        <div class="logo-badge">U</div>
+       <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+      <li><a href="pages/events.html" class="nav-link">Events</a></li>
+      <li><a href="pages/resources.html" class="nav-link">Resources</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      <li><a href="pages/login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="pages/signup.html" class="btn-nav-cta">Sign Up</a></li>
+      </ul>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-icon">t</a>
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">yt</a>
+        <a href="#" class="social-icon">ig</a>
+      </div>
+    </div>
   </footer>
 
-  <!-- JavaScript -->
-  <script src="script.js"></script>
+  <script src="src/javascript.js"></script>
 </body>
 </html>

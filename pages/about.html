@@ -3,92 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About UniConnect</title>
-  <link rel="stylesheet" href="style.css">
+  <title>UniConnect | About Us</title>
+  <link rel="stylesheet" href="../src/style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav>
-    <h1>UniConnect</h1>
-    <ul>
-      <li><a href="index.html">HOME</a></li>
-      <li><a href="about.html" class="active">ABOUT</a></li>
-      <li><a href="#events">EVENTS</a></li>
-      <li><a href="#resources">RESOURCES</a></li>
-      <li><a href="#contact">CONTACT</a></li>
-      <li><a href="#login">LOGIN</a></li>
-      <li><a href="#signup">SIGNUP</a></li>
+  <nav class="navbar">
+    <div class="logo-container">
+      <div class="logo-badge">U</div>
+      <span class="logo-text">UniConnect</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="events.html" class="nav-link">Events</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="signup.html" class="btn-nav-cta">Sign Up</a></li>
     </ul>
   </nav>
 
-  <!-- Vision Section -->
-  <section id="vision">
-    <h2>Our Vision</h2>
-    <p>To be the premier student-centered platform that fosters meaningful connections, promotes academic and personal growth.</p>
-  </section>
+  <header class="hero-banner">
+    <div class="hero-content">
+      <h1>About Us</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+    </div>
+  </header>
 
-  <!-- Mission Section -->
-  <section id="mission">
-    <h2>Our Mission</h2>
-    <p>UniConnect — To connect, empower, and inspire students. We strive to create a thriving community where students can build lasting relationships, access valuable resources, and achieve their academic and personal goals.</p>
-    <div class="icons">
-      <div class="icon">
-        <img src="connect-icon.png" alt="Connect">
-        <p>Connect</p>
+  <main class="main-container">
+    <section style="display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-bottom: 4rem;">
+      <div style="flex: 1;">
+        <h2 style="font-size: 2rem; color: var(--navy-dark); margin-bottom: 1rem;">Our Mission</h2>
+        <p style="color: var(--text-muted);">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
       </div>
-      <div class="icon">
-        <img src="empower-icon.png" alt="Empower">
-        <p>Empower</p>
+      <div style="font-size: 5rem; color: var(--gold-primary);">★</div>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <h2>Executive Team</h2>
       </div>
-      <div class="icon">
-        <img src="inspire-icon.png" alt="Inspire">
-        <p>Inspire</p>
+      <div class="grid-3">
+        <div class="card" style="padding: 1.5rem; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" style="width: 80px; height: 80px; border-radius: 8px; margin: 0 auto 1rem; object-fit: cover;" alt="Team">
+          <h3 class="card-title">Jane Doe</h3>
+          <p class="card-subtitle">President</p>
+          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="card" style="padding: 1.5rem; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" style="width: 80px; height: 80px; border-radius: 8px; margin: 0 auto 1rem; object-fit: cover;" alt="Team">
+          <h3 class="card-title">John Smith</h3>
+          <p class="card-subtitle">Vice President</p>
+          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="card" style="padding: 1.5rem; text-align: center;">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80" style="width: 80px; height: 80px; border-radius: 8px; margin: 0 auto 1rem; object-fit: cover;" alt="Team">
+          <h3 class="card-title">Jane Doe</h3>
+          <p class="card-subtitle">Dean of Students</p>
+          <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
       </div>
-      <div class="icon">
-        <img src="achieve-icon.png" alt="Achieve">
-        <p>Achieve</p>
+    </section>
+
+    <div class="map-container">
+      <h3 style="margin-bottom: 1rem; color: var(--navy-dark);">Map Section</h3>
+      <div class="map-placeholder">
+        <div class="map-pin" style="top: 40%; left: 30%;"></div>
+        <div class="map-pin" style="top: 60%; left: 70%;"></div>
       </div>
     </div>
-  </section>
+  </main>
 
-  <!-- Executive Team Section -->
-  <section id="team">
-    <h2>Executive Team</h2>
-    <div class="team-grid">
-      <div class="member">
-        <h3>Ama Serwaa Owusu-Antwi</h3>
-        <p>Chief Operating Officer (COO): Oversees operations ensuring efficiency and excellence.</p>
-      </div>
-      <div class="member">
-        <h3>Priscilla Agyeman</h3>
-        <p>Director of Student Engagement: Focused on building an inclusive student community through engagement initiatives.</p>
-      </div>
-      <div class="member">
-        <h3>Samuel Asante</h3>
-        <p>Chief Technology Officer (CTO): Leads the technology team, ensuring innovative solutions.</p>
-      </div>
-      <div class="member">
-        <h3>Cynthia Akosua Owusu</h3>
-        <p>Partnerships & Career Development Manager: Works on internships, partnerships, and career programs for students.</p>
-      </div>
-      <div class="member">
-        <h3>Mitchel Ofori</h3>
-        <p>Marketing & Communications Manager: Drives brand awareness and creative campaigns across campuses.</p>
-      </div>
-      <div class="member">
-        <h3>Daniel Mensah</h3>
-        <p>Founder & Chief Executive Officer (CEO): Visionary leader dedicated to student success and committed to academic and personal growth.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer>
-    <p>&copy; 2026 UniConnect | All Rights Reserved</p>
+    <div class="footer-content">
+      <div class="footer-info">
+        <div class="logo-badge">U</div>
+       <ul class="nav-menu">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+      <li><a href="pages/events.html" class="nav-link">Events</a></li>
+      <li><a href="pages/resources.html" class="nav-link">Resources</a></li>
+      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      <li><a href="pages/login.html" class="btn-nav-cta">Log In</a></li>
+      <li><a href="pages/signup.html" class="btn-nav-cta">Sign Up</a></li>
+      </ul>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-icon">t</a>
+        <a href="#" class="social-icon">f</a>
+        <a href="#" class="social-icon">yt</a>
+        <a href="#" class="social-icon">ig</a>
+      </div>
+    </div>
   </footer>
 
-  <!-- JavaScript -->
-  <script src="script.js"></script>
+  <script src="../src/javascript.js"></script>
 </body>
 </html>
