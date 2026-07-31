@@ -1,90 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - UniConnect</title>
-    <link rel="stylesheet" href="../src/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniConnect | Sign Up</title>
+  <link rel="stylesheet" href="../src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* minimal page-specific tweaks to ensure full-bleed hero on this page */
+    .signup-hero {
+      overflow: hidden;
+    }
+  </style>
 </head>
-<body>
+
+<body class="signup-page">
 
   <nav class="navbar">
     <div class="logo">
-            <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
-           
-        </div>
-    <nav>
-     <ul class="nav-links">
-                <li><a href="../index.html" class="nav-link">HOME</a></li>
-                <li><a href="about.html"class="nav-link">ABOUT</a></li>
-                <li><a href="login.html" class="nav-link">LOGIN</a></li>
-                <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
-                <li><a href="events.html" class="nav-link">EVENTS</a></li>
-                <li><a href="resources.html"class="nav-link">RESOURCES</a></li>
-                <li><a href="contact.html"class="nav-link">CONTACT</a></li>
-            </ul>
-        </nav>
+      <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
+    </div>
+    <ul class="nav-links">
+      <li><a href="../index.html" class="nav-link">HOME</a></li>
+      <li><a href="about.html" class="nav-link">ABOUT</a></li>
+      <li><a href="login.html" class="nav-link">LOGIN</a></li>
+      <li><a href="signup.html" class="nav-link active">SIGNUP</a></li>
+      <li><a href="events.html" class="nav-link">EVENTS</a></li>
+      <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+      <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+    </ul>
   </nav>
 
-  <div class="auth-hero-wrapper">
-    <div class="auth-hero-bg"></div>
+  <header class="signup-hero" style="background: var(--navy-dark); padding: 2rem 0; text-align:center;">
+    <img src="../images/WhatsApp Image 2026-07-23 at 10.46.13 AM.jpeg" alt="Hero"
+      style="width:100%; height: 500px; object-fit:cover; display:block;">
+    <h1 style="color:black; margin-top:1rem; font-size:2rem;">SIGNUP</h1>
+  </header>
 
-    <div class="auth-card auth-card-wide">
-      <div class="auth-badge-icon"></div>
-      <h2>Welcome to UniConnect</h2>
-      
-      <form id="signupForm">
-        <div class="form-row">
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="First Name" required>
-          </div>
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="Last Name" required>
-          </div>
+  <main class="main-container">
+    <section class="signup-columns">
+      <div class="signup-card student-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 10.45.48 AM.jpeg" alt="Students" class="signup-thumb">
+        <h3>Student Information</h3>
+        <p class="muted">Full Name</p>
+        <input class="gold-input" >
+        <p class="muted">Password</p>
+        <input class="gold-input" type="password">
+        <p class="muted">Confirm Password</p>
+        <input class="gold-input" type="password">
+        <p class="muted">Graduation Year</p>
+        <input class="gold-input" >
+        <button class="gold-btn">Register As Student</button>
+      </div>
+
+      <div class="signup-card alumni-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 10.45.47 AM (1).jpeg" alt="Alumni" class="signup-thumb">
+        <h3>Alumni / General Information</h3>
+        <p class="muted">Company / Institution Name</p>
+        <input class="gold-input">
+        <p class="muted">Job Title (optional)</p>
+        <input class="gold-input">
+        <p class="muted">Primary Areas of Interest (optional)</p>
+        <textarea class="gold-input" style="height:200px; border-radius:8px;"></textarea>
+        <div style="display:flex; gap:1rem; margin-top:0.75rem;">
+          <button class="gold-btn">Register As Alumni</button>
         </div>
+      </div>
+    </section>
 
-        <div class="form-group">
-          <input type="email" class="form-control" placeholder="University Email" required>
-        </div>
+    <section class="signup-consent">
+      <label class="consent"><input type="checkbox"> I agree to the Privacy Policy</label>
+      <label class="consent"><input type="checkbox"> Allow my profile to be searchable by other users</label>
+      <label class="consent"><input type="checkbox"> Receive Event Invitations</label>
+      <label class="consent"><input type="checkbox"> Receive Alumni Association News</label>
+      <label class="consent"><input type="checkbox"> Receive relevant Resources</label>
+    </section>
+  </main>
 
-        <div class="form-row">
-          <div class="form-group">
-            <input type="password" class="form-control" placeholder="Password" required>
-          </div>
-          <div class="form-group">
-            <input type="password" class="form-control" placeholder="Confirm Password" required>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <select class="form-control">
-              <option>Select Program</option>
-              <option>Computer Science</option>
-              <option>Business Administration</option>
-              <option>Public Administration</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <input type="text" class="form-control" placeholder="Upload Photo URL">
-          </div>
-        </div>
-
-        <button type="submit" class="btn-gold w-full mt-1">Create Account</button>
-      </form>
-
-      <p class="auth-footer-text">Already have an account? <a href="login.html">Log In</a></p>
-    </div>
-  </div>
-
-   <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
-            </div>
-            <ul class="footer-links">
-               <ul class="nav-links">
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
+      </div>
+       <ul class="footer-links">
+                <ul class="nav-links">
                 <li><a href="../index.html" class="nav-link">HOME</a></li>
                 <li><a href="about.html"class="nav-link">ABOUT</a></li>
                 <li><a href="login.html" class="nav-link">LOGIN</a></li>
@@ -93,16 +93,21 @@
                 <li><a href="resources.html"class="nav-link">RESOURCES</a></li>
                 <li><a href="contact.html"class="nav-link">CONTACT</a></li>
             </ul>
-            </ul>
             <div class="social-links">
-                <a href="https://www.bing.com/ck/a?!&&p=ae91c97b30c07735f25e3ee94090b864ebb62820b8282de7275722b04a9a4578JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=twitter+login&u=a1aHR0cHM6Ly94LmNvbS8" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=228592fc5c11f2f0f065e7c1a84ecda1ce740b57b6cc0e5e9009cd07a1cbfe78JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=facebook+login&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2xvZ2luLnBocC8" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=5305dd3dd94c4109027a140ecaf5f48121b698465bcd5400983bcaa329840789JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=youtube+login&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=f1a14440204d2ce26b5826cff2e5d3bbd6f98e4f3d3e6c75d04c2f28be6f1a2bJmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=instagram+login&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.bing.com/ck/a?!&&p=ae91c97b30c07735f25e3ee94090b864ebb62820b8282de7275722b04a9a4578JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=twitter+login&u=a1aHR0cHM6Ly94LmNvbS8"
+                    class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.bing.com/ck/a?!&&p=228592fc5c11f2f0f065e7c1a84ecda1ce740b57b6cc0e5e9009cd07a1cbfe78JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=facebook+login&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2xvZ2luLnBocC8"
+                    class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.bing.com/ck/a?!&&p=5305dd3dd94c4109027a140ecaf5f48121b698465bcd5400983bcaa329840789JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=youtube+login&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v"
+                    class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.bing.com/ck/a?!&&p=f1a14440204d2ce26b5826cff2e5d3bbd6f98e4f3d3e6c75d04c2f28be6f1a2bJmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=instagram+login&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8"
+                    class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             </div>
-        </div>
-    </footer>
+            </ul>
+    </div>
+  </footer>
 
-    <script src="../src/javascript.js"></script>
+  <script src="../src/javascript.js"></script>
 </body>
+
 </html>

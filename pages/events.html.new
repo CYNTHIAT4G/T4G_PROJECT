@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniConnect | Events</title>
+  <link rel="stylesheet" href="../src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="events-page">
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
+    </div>
+    <ul class="nav-links">
+      <li><a href="../index.html" class="nav-link">HOME</a></li>
+      <li><a href="about.html" class="nav-link">ABOUT</a></li>
+      <li><a href="login.html" class="nav-link">LOGIN</a></li>
+      <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
+      <li><a href="events.html" class="nav-link active">EVENTS</a></li>
+      <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+      <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <header class="events-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-copy">
+      <h1>UNICONNECT</h1>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="events-grid">
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1515162305280-3e53f0c0e4d4?auto=format&fit=crop&w=900&q=80" alt="Strategy & Planning">
+        <div class="event-label">Strategy & Planning</div>
+      </article>
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1515169067864-5387ec356754?auto=format&fit=crop&w=900&q=80" alt="Annual Conference">
+        <div class="event-label">Annual Conference</div>
+      </article>
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Innovation & Tech">
+        <div class="event-label">Innovation & Tech</div>
+      </article>
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Campus Involvement">
+        <div class="event-label">Campus Involvement</div>
+      </article>
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80" alt="Welcome Week">
+        <div class="event-label">Welcome Week</div>
+      </article>
+      <article class="event-card">
+        <img src="https://images.unsplash.com/photo-1498079022511-d15614cb1c02?auto=format&fit=crop&w=900&q=80" alt="Community Fair">
+        <div class="event-label">Community Fair</div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
+      </div>
+    </div>
+  </footer>
+
+  <script src="../src/javascript.js"></script>
+</body>
+</html>

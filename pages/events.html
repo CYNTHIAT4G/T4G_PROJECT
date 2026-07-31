@@ -1,112 +1,93 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - UniConnect</title>
-    <link rel="stylesheet" href="../src/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniConnect | Events</title>
+  <link rel="stylesheet" href="../src/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body>
+<body class="events-page">
 
   <nav class="navbar">
     <div class="logo">
-            <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
-            
-        </div>
+      <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
+    </div>
     <ul class="nav-links">
-                <li><a href="../index.html" class="nav-link">HOME</a></li>
-                <li><a href="about.html"class="nav-link">ABOUT</a></li>
-                <li><a href="login.html" class="nav-link">LOGIN</a></li>
-                <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
-                <li><a href="events.html" class="nav-link">EVENTS</a></li>
-                <li><a href="resources.html"class="nav-link">RESOURCES</a></li>
-                <li><a href="contact.html"class="nav-link">CONTACT</a></li>
-            </ul>
+      <li><a href="../index.html" class="nav-link">HOME</a></li>
+      <li><a href="about.html" class="nav-link">ABOUT</a></li>
+      <li><a href="login.html" class="nav-link">LOGIN</a></li>
+      <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
+      <li><a href="events.html" class="nav-link active">EVENTS</a></li>
+      <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+      <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+    </ul>
   </nav>
 
-  <header class="hero-banner">
-    <div class="hero-content">
-      <h1>Campus Events</h1>
-      <p>Stay informed about upcoming workshops, galas, and symposiums.</p>
-    </div>
+  <header class="events-hero">
+    <img src="../images/WhatsApp Image 2026-07-22 at 12.16.56 PM.jpeg" alt="">
+    <div class="hero-overlay"></div>
   </header>
 
   <main class="main-container">
-    <section>
-      <div class="section-header">
-        <h2>Featured Events</h2>
-      </div>
-
-      <div class="grid-3">
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Gala">
-          <div class="card-body">
-            <h3 class="card-title">Alumni Gala Dinner</h3>
-            <p class="card-subtitle">Dec 5, 2026 - 1:20pm</p>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-            <button class="btn-gold">Sign Up</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Symposium">
-          <div class="card-body">
-            <h3 class="card-title">Research Symposium</h3>
-            <p class="card-subtitle">Dec 2, 2026 - 1:45pm</p>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-            <button class="btn-gold">Sign Up</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Orientation">
-          <div class="card-body">
-            <h3 class="card-title">Student Orientation</h3>
-            <p class="card-subtitle">Dec 5, 2026 - 7:50pm</p>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
-            <button class="btn-gold">Sign Up</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section style="margin-top: 4rem;">
-      <div style="display: flex; gap: 2rem; align-items: center; background: var(--white); padding: 2rem; border-radius: var(--card-radius);">
-        <div style="flex: 1;">
-          <h2 style="color: var(--navy-dark); margin-bottom: 0.5rem;">Upcoming Events</h2>
-          <p style="color: var(--text-muted);">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
-        </div>
-        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=600&q=80" style="width: 350px; border-radius: 8px;" alt="Audience">
-      </div>
+    <section class="events-grid">
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 1.14.57 PM.jpeg" alt="Strategy & Planning">
+        <div class="event-label">Strategy & Planning</div>
+      </article>
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 1.17.20 PM.jpeg" alt="Annual Conference">
+        <div class="event-label">Annual Conference</div>
+      </article>
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 1.18.25 PM.jpeg" alt="Innovation & Tech">
+        <div class="event-label">Innovation & Tech</div>
+      </article>
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 1.21.05 PM.jpeg" alt="Campus Involvement">
+        <div class="event-label">Campus Involvement</div>
+      </article>
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-23 at 1.23.21 PM.jpeg" alt="Welcome Week">
+        <div class="event-label">Welcome Week</div>
+      </article>
+      <article class="event-card">
+        <img src="../images/WhatsApp Image 2026-07-22 at 12.16.56 PM.jpeg" alt="Community Fair">
+        <div class="event-label">Career Fair</div>
+      </article>
     </section>
   </main>
 
- <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
-            </div>
-            <ul class="footer-links">
-                <ul class="nav-links">
-                <li><a href="../index.html" class="nav-link">HOME</a></li>
-                <li><a href="about.html"class="nav-link">ABOUT</a></li>
-                <li><a href="login.html" class="nav-link">LOGIN</a></li>
-                <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
-                <li><a href="events.html" class="nav-link">EVENTS</a></li>
-                <li><a href="resources.html"class="nav-link">RESOURCES</a></li>
-                <li><a href="contact.html"class="nav-link">CONTACT</a></li>
-            </ul>
-            </ul>
-            <div class="social-links">
-                <a href="https://www.bing.com/ck/a?!&&p=ae91c97b30c07735f25e3ee94090b864ebb62820b8282de7275722b04a9a4578JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=twitter+login&u=a1aHR0cHM6Ly94LmNvbS8" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=228592fc5c11f2f0f065e7c1a84ecda1ce740b57b6cc0e5e9009cd07a1cbfe78JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=facebook+login&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2xvZ2luLnBocC8" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=5305dd3dd94c4109027a140ecaf5f48121b698465bcd5400983bcaa329840789JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=youtube+login&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-    <a href="https://www.bing.com/ck/a?!&&p=f1a14440204d2ce26b5826cff2e5d3bbd6f98e4f3d3e6c75d04c2f28be6f1a2bJmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=instagram+login&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            </div>
-        </div>
-    </footer>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
+      </div>
+       <ul class="footer-links">
+        <ul class="nav-links">
+          <li><a href="../index.html" class="nav-link">HOME</a></li>
+          <li><a href="about.html" class="nav-link">ABOUT</a></li>
+          <li><a href="login.html" class="nav-link">LOGIN</a></li>
+          <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
+          <li><a href="events.html" class="nav-link">EVENTS</a></li>
+          <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+          <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+        </ul>
+      </ul>
+      <div class="social-links">
+        <a href="https://www.bing.com/ck/a?!&&p=ae91c97b30c07735f25e3ee94090b864ebb62820b8282de7275722b04a9a4578JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=twitter+login&u=a1aHR0cHM6Ly94LmNvbS8"
+          class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.bing.com/ck/a?!&&p=228592fc5c11f2f0f065e7c1a84ecda1ce740b57b6cc0e5e9009cd07a1cbfe78JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=facebook+login&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2xvZ2luLnBocC8"
+          class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.bing.com/ck/a?!&&p=5305dd3dd94c4109027a140ecaf5f48121b698465bcd5400983bcaa329840789JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=youtube+login&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v"
+          class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.bing.com/ck/a?!&&p=f1a14440204d2ce26b5826cff2e5d3bbd6f98e4f3d3e6c75d04c2f28be6f1a2bJmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=instagram+login&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8"
+          class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    </div>
+  </footer>
 
-    <script src="../src/javascript.js"></script>
+  <script src="../src/javascript.js"></script>
 </body>
 </html>
