@@ -4,19 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us - UniConnect</title>
+  <title>UniConnect - Contact Us</title>
   <link rel="stylesheet" href="../src/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
-<body>
+<body class="contact-page">
 
-  <nav class="navbar">
-    <div class="logo">
-      <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
-
-    </div>
-    <nav>
+  <!-- Top Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <div class="logo">
+          <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
+        </div>
+      </div>
+       <button class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+</button>
       <ul class="nav-links">
         <li><a href="../index.html" class="nav-link">HOME</a></li>
         <li><a href="about.html" class="nav-link">ABOUT</a></li>
@@ -24,97 +29,150 @@
         <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
         <li><a href="events.html" class="nav-link">EVENTS</a></li>
         <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
-        <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+        <li><a href="contact.html" class="nav-link active">CONTACT</a></li>
       </ul>
     </nav>
-  </nav>
-
-  <header class="hero-banner hero-contact">
-    <div class="hero-content hero-contact-content">
-      <div class="hero-contact-pill">CONNECT WITH UNICONNECT US</div>
-    </div>
+    <div class="nav-overlay"></div>
   </header>
 
-  <main class="main-container mt-0">
-    <div class="contact-layout">
-      <div class="contact-form-side">
-        <h2>SEND US A MESSAGE</h2>
-        <form id="contactForm">
-          <div class="form-row">
-            <input type="text" class="form-control" placeholder="Name" required>
-            <input type="email" class="form-control" placeholder="Email" required>
-          </div>
+  <!-- Hero Section with Background Image -->
+  <section class="hero-section">
+    <div class="banner-overlay">
 
-          <div class="form-row single-row">
-            <input type="text" class="form-control" placeholder="Subject" required>
-          </div>
+      <h1>CONNECT WITH UNICONNECT US</h1>
+    </div>
+  </section>
 
-          <div class="form-row message-row">
-            <textarea class="message-field" rows="12" placeholder="Message" required></textarea>
-          </div>
+  <!-- Main Contact Content -->
+  <main class="contact-container">
+    <h2>SEND US A MESSAGE</h2>
 
-          <button type="submit" class="btn-gold btn-contact-submit">Send Message</button>
-        </form>
-      </div>
-
-      <div class="contact-info-side">
-        <div class="contact-info-panel">
-          <div class="contact-info-header">
-            <h3>CONTACT</h3>
-          </div>
-
-          <div class="contact-detail-list">
-            <div class="contact-detail-item"><i class="fa-solid fa-phone"></i> 0530765582</div>
-            <div class="contact-detail-item"><i class="fa-solid fa-envelope"></i> UNICONNECT@GMAIL.COM</div>
-            <div class="contact-detail-item"><i class="fa-brands fa-instagram"></i> UNI_CONNECT</div>
-          </div>
-
-          <div class="faq-section">
-            <h3>FAQ</h3>
-            <div class="faq-item"><strong>Who can attend?</strong>
-              <p>All students and campus guests are welcome to join events and workshops.</p>
-            </div>
-            <div class="faq-item"><strong>What should I bring?</strong>
-              <p>Bring your student ID and any required registration details for events.</p>
-            </div>
-            <div class="faq-item"><strong>Where are events held?</strong>
-              <p>Events are hosted across campus, including the student center and auditorium.</p>
-            </div>
-          </div>
+    <form id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">NAME</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">EMAIL</label>
+          <input type="email" id="email" name="email" required>
         </div>
       </div>
-    </div>
+
+      <div class="form-group subject-group">
+        <label for="subject">SUBJECT</label>
+        <input type="text" id="subject" name="subject" required>
+      </div>
+
+      <div class="form-group message-group">
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" rows="10" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">SEND</button>
+    </form>
   </main>
 
-  <footer>
-    <div class="footer-content">
-      <div class="footer-logo">
-        <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="Logo">
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-info">
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>0530765582</span>
       </div>
-      <ul class="footer-links">
-        <ul class="nav-links">
-          <li><a href="../index.html" class="nav-link">HOME</a></li>
-          <li><a href="about.html" class="nav-link">ABOUT</a></li>
-          <li><a href="login.html" class="nav-link">LOGIN</a></li>
-          <li><a href="signup.html" class="nav-link">SIGNUP</a></li>
-          <li><a href="events.html" class="nav-link">EVENTS</a></li>
-          <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
-          <li><a href="contact.html" class="nav-link">CONTACT</a></li>
-        </ul>
-      </ul>
-      <div class="social-links">
-        <a href="https://www.bing.com/ck/a?!&&p=ae91c97b30c07735f25e3ee94090b864ebb62820b8282de7275722b04a9a4578JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=twitter+login&u=a1aHR0cHM6Ly94LmNvbS8"
-          class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-        <a href="https://www.bing.com/ck/a?!&&p=228592fc5c11f2f0f065e7c1a84ecda1ce740b57b6cc0e5e9009cd07a1cbfe78JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=facebook+login&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2xvZ2luLnBocC8"
-          class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.bing.com/ck/a?!&&p=5305dd3dd94c4109027a140ecaf5f48121b698465bcd5400983bcaa329840789JmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=youtube+login&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20v"
-          class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-        <a href="https://www.bing.com/ck/a?!&&p=f1a14440204d2ce26b5826cff2e5d3bbd6f98e4f3d3e6c75d04c2f28be6f1a2bJmltdHM9MTc4NTI4MzIwMA&ptn=3&ver=2&hsh=4&fclid=35e20235-1af3-6b01-2d91-15401be96afb&psq=instagram+login&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8"
-          class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <div class="info-item">
+        <i class="fa-solid fa-envelope"></i>
+        <span>uniconnect416@gmail.com</span>
       </div>
+      <div class="info-item">
+        <i class="fa-brands fa-instagram"></i>
+        <span>UNI_CONNECT</span>
+      </div>
+    </div>
+
+    <div class="footer-faq">
+      <h3>FAQ</h3>
+      <p>Who can attend?</p>
+      <p>What should I bring?</p>
+      <p>Where are events held?</p>
     </div>
   </footer>
 
+  <!-- Bottom Bar -->
+  <div class="bottom-bar">
+    <div class="logo-container">
+      <img src="../images/WhatsApp Image 2026-07-23 at 6.45.34 AM.jpeg" alt="UniConnect Logo" class="logo-img">
+    </div>
+    <nav class="footer-links">
+       <button class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+</button>
+      <a href="../index.html" class="nav-link">HOME</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+      <a href="login.html" class="nav-link">LOGIN</a>
+      <a href="signup.html" class="nav-link">SIGNUP</a>
+      <a href="events.html" class="nav-link">EVENTS</a>
+      <a href="resources.html" class="nav-link">RESOURCES</a>
+      <a href="contact.html" class="nav-link active">CONTACT</a>
+    </nav>
+    <div class="social-icons">
+      <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.querySelector('.contact-page .menu-toggle');
+    const body = document.body;
+    const navOverlay = document.querySelector('.contact-page .nav-overlay');
+    const navLinks = document.querySelectorAll('.contact-page .nav-links a');
+
+    const openMenu = () => {
+      body.classList.add('mobile-menu-open');
+      body.classList.add('no-scroll');
+      menuToggle?.setAttribute('aria-expanded', 'true');
+      menuToggle?.classList.add('open');
+      const icon = menuToggle?.querySelector('i');
+      if (icon) {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      }
+    };
+
+    const closeMenu = () => {
+      body.classList.remove('mobile-menu-open');
+      body.classList.remove('no-scroll');
+      menuToggle?.setAttribute('aria-expanded', 'false');
+      menuToggle?.classList.remove('open');
+      const icon = menuToggle?.querySelector('i');
+      if (icon) {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    };
+
+    menuToggle?.addEventListener('click', () => {
+      if (body.classList.contains('mobile-menu-open')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    navOverlay?.addEventListener('click', closeMenu);
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && body.classList.contains('mobile-menu-open')) {
+        closeMenu();
+      }
+    });
+  </script>
   <script src="../src/javascript.js"></script>
 </body>
 
